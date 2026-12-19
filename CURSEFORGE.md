@@ -48,7 +48,7 @@ Found a bug or have an idea? [Open an issue on GitHub](https://github.com/severd
 
 ## Support the addon
 
-ARS Forever is free. If it helps you, you can [leave a small tip on Ko-fi](https://ko-fi.com/tauntmasterforever). Thank you!
+ARS Forever is free. If it helps you, you can [leave a small tip on Ko-fi](https://ko-fi.com/severd8). Thank you!
 
 ## All addons by me
 

@@ -582,6 +582,19 @@ Test("welcome window: once per version", function()
     eq(A.splash, nil, "already seen")
 end)
 
+Test("Ko-fi link is the new one everywhere", function()
+    Fresh()
+    RunTimers()
+    local text = A.splash.text:GetText()
+    yes(text:find("ko-fi.com/severd8", 1, true), "welcome window has the new link")
+    no(text:find("tauntmasterforever", 1, true), "welcome window has no old link")
+    for _, f in ipairs({ "README.md", "CURSEFORGE.md" }) do
+        local src = ReadFile(f)
+        yes(src:find("https://ko-fi.com/severd8", 1, true), f .. " has the new link")
+        no(src:find("ko-fi.com/tauntmasterforever", 1, true), f .. " has no old link")
+    end
+end)
+
 Test("every slash command runs", function()
     Fresh()
     SetTarget(OTHER)

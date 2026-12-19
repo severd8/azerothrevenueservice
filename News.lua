@@ -6,6 +6,9 @@ local _, ns = ...
 local A = ns.ARS
 
 A.NEWS = {
+    { version = "1.0.2", date = "2026-12-19", items = {
+        "New Ko-fi link on the welcome screen: ko-fi.com/severd8.",
+    } },
     { version = "1.0.1", date = "2026-11-13", items = {
         "First Aid shows the right rank: the game's own statistic also added your Alchemy rank. Saved captures are corrected too.",
     } },
